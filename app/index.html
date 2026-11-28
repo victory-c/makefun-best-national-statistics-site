@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203e37">
+  <meta name="description" content="A clearer picture of the United Kingdom. Explore 24 years of sourced statistics on people, the economy and the environment. Independent, free and entirely offline.">
+  <title>Common Ground — The UK, in perspective</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#overview" aria-label="Common Ground home"><span class="brand-mark" aria-hidden="true">c<span>g</span></span><span>common<br>ground<span class="brand-period">.</span></span></a>
+    <div class="edition">A COUNTRY, UNDERSTOOD.</div>
+    <div class="country"><span class="country-dot"></span><div><strong>United Kingdom</strong><small>National statistical portrait</small></div><span class="country-code">UK</span></div>
+    <div class="nav-label">EXPLORE THE NUMBERS</div>
+    <nav id="navigation">
+      <a href="#overview" data-route="overview"><span aria-hidden="true">◫</span>At a glance<span class="nav-arrow">↗</span></a>
+      <a href="#economy" data-route="economy"><span aria-hidden="true">↗</span>Economy</a>
+      <a href="#people" data-route="people"><span aria-hidden="true">◎</span>People & society</a>
+      <a href="#environment" data-route="environment"><span aria-hidden="true">❋</span>Environment</a>
+      <a href="#compare" data-route="compare"><span aria-hidden="true">⇄</span>Country comparison</a>
+    </nav>
+    <div class="nav-label second-label">GO A LITTLE DEEPER</div>
+    <nav class="utility-nav">
+      <a href="#data" data-route="data"><span aria-hidden="true">▦</span>Data library<span class="nav-count">12</span></a>
+      <a href="#sources" data-route="sources"><span aria-hidden="true">☷</span>Sources & methods</a>
+    </nav>
+    <div class="sidebar-note"><span class="tiny-star">✳</span><p>Big picture.<br>Small details.<br><em>Better questions.</em></p><span>Independent. Open. For everyone.</span></div>
+    <div class="sidebar-footer">No tracking. No noise.<br>Just a little more perspective.</div>
+  </aside>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="breadcrumb">The United Kingdom <span>/</span> <span id="crumb">At a glance</span></div>
+      <a class="mobile-brand" href="#overview">common ground.</a>
+      <div class="top-actions"><span class="snapshot"><i></i> 2023 data edition</span><button id="search-open" class="search-button" aria-label="Search indicators"><span aria-hidden="true">⌕</span><span>Find a statistic</span><kbd>/</kbd></button></div>
+    </header>
+    <main id="main" tabindex="-1"><div class="loading">Gathering a little perspective…</div></main>
+    <footer class="page-footer"><a href="#overview">common ground.</a><span>An independent view. Not an official government website.</span><a href="#sources">Our sources & approach ↗</a></footer>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-top"><h2 id="search-title">What are you curious about?</h2><button id="search-close" class="icon-button" aria-label="Close search">×</button></div>
+    <label class="search-field"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Try population, inflation, energy…" autocomplete="off" aria-label="Search statistics"></label>
+    <div id="search-results" aria-live="polite"></div>
+    <p class="search-tip">12 indicators. One clearer picture. <kbd>esc</kbd> to close.</p>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>This explorer needs JavaScript to draw its charts. All observations are also available in <a href="data.json">the local data file</a>.</noscript>
+</body>
+</html>
